@@ -1,3 +1,5 @@
+<img src="showcase/icon.png" width="96" alt="The Jarvix icon">
+
 # Jarvix
 
 A personal assistant that learns from corrections, and keeps improving how it learns.
