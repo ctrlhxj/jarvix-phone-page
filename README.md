@@ -106,7 +106,7 @@ The long goal is an assistant that reads and writes the way its user would, hard
 
 ## Try the iPhone app
 
-![Three phones: the morning list, a row just ticked with Undo, and a row from a meeting](showcase/hero.png)
+![Three phones: the morning list, a row just done with Undo, and a row from a meeting](showcase/hero.png)
 
 The same morning list, on an iPhone. To try it, open the website linked at the top of this repo and press **See a sample**. The list in it is made up.
 
