@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jarvix phone: privacy</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1rem/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+      h1 { font-size: 1.75rem; line-height: 1.25; }
+      h2 { margin-top: 2rem; font-size: 1.2rem; }
+      li { margin: 0.4rem 0; }
+    </style>
+  </head>
+  <body>
+    <h1>Jarvix phone: privacy</h1>
+    <p>Last updated December 26, 2026</p>
+    <p>Jarvix phone is a personal project: a web page that shows one person's to do list on their iPhone. The list comes from Jarvix, an app on that person's Mac, and goes through their own Google Drive. An item on the list is called a line here. Most lines come from a mail, a chat message or a meeting.</p>
+    <h2>What it can open</h2>
+    <p>It asks Google for one permission, <code>drive.file</code>. With <a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth">this permission</a>, it can open only the files that it or the Mac made for the phone, in a Drive folder named "Jarvix phone".</p>
+    <h2>What it keeps in that folder</h2>
+    <ul>
+      <li>The list: the lines still open, with their links, the names and times of meetings, and what was agreed in the meeting a line came from.</li>
+      <li>People: the names and email addresses of people in one on ones.</li>
+      <li>Notes for Claude, Anthropic's AI assistant, for when a line is handed to it: the plan for the line, who wrote the mail or chat message it came from, that message's subject and sometimes its opening words, or the meeting it came from, and questions to raise in a one on one.</li>
+      <li>What is done on the phone: lines ticked, put off or added.</li>
+      <li>About the devices: the names of the Mac and the phone, when each was last awake or open, and the address Apple uses to send the phone notices about urgent lines.</li>
+    </ul>
+    <p>Google <a href="https://support.google.com/drive/answer/10375054">encrypts these files</a> on the way and in storage. Jarvix adds no encryption of its own, so anyone who can sign in to that Google account can read them.</p>
+    <p>The phone keeps its own Google sign in and a copy of the list, so the list opens without a connection.</p>
+    <h2>Who else receives anything</h2>
+    <p>Apple delivers the notices. Each one holds how many urgent lines are open and, when it is about a single line, a code that stands for that line. Both are encrypted, and the line's words are never in it.</p>
+    <p>From the phone, Claude receives a line and its notes only when the person presses the Claude button, which copies them as a message, then pastes that message into Claude and sends it. On the Mac, Jarvix also uses Claude to read mail, chat messages and meeting transcripts, and to write the list, draft replies and meeting summaries.</p>
+    <p>GitHub hosts the Jarvix phone web page and, like any web host, can see the internet address of whoever opens it.</p>
+    <p>Jarvix does not sell this information, use it for ads or train AI models with it.</p>
+    <h2>How to remove it</h2>
+    <p>Press Unlink in Jarvix on the Mac. Usually at once, and within about an hour once Google can be reached, this moves these files to the trash in Google Drive, where <a href="https://support.google.com/drive/answer/2375102">Google deletes them after 30 days</a>, and ends the phone's access. Access can also be removed in the Google account's settings. Unlink this phone, in the settings of Jarvix on the iPhone, removes the copy kept there.</p>
+    <h2>Questions</h2>
+    <p><a href="https://github.com/ctrlhxj/jarvix-phone-page/issues">Open an issue</a> on GitHub. Issues are public, so please leave out anything private.</p>
+  </body>
+</html>
